@@ -5,19 +5,20 @@ import java.time.Instant;
 import java.util.UUID;
 
 // Aggregate Root - maintains domain invariants
-public class PaymentEnvelope {
+public class AuthorizationEnvelope {
     
     private final String paymentId;
+    private final RequestId requestId;
     private PaymentEnvelopeStatus status;
     private final PaymentContext context;
     private final RetryPolicy retryPolicy;
-    private final PaymentHistory history;
+    private PaymentHistory history;
     private Reconciliation reconciliation;
     private FailureReason lastFailureReason;
     private Instant createdAt;
     private Instant lastModifiedAt;
     
-    public PaymentEnvelope(PaymentContext context, RetryPolicy retryPolicy) {
+    public AuthorizationEnvelope(PaymentContext context, RetryPolicy retryPolicy) {
         if (context == null) {
             throw new IllegalArgumentException("Payment context cannot be null");
         }

@@ -15,6 +15,7 @@
         <module>payment-prcoessor-compensator-adyen-async</module>
         <module>payment-adyen-common-model</module>
         <module>payment-processor-adyen-orchestrator</module>
+        <module>payment-module</module>
     </modules>
 
     <properties>

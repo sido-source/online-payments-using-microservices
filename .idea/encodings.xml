@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/PaymentRouter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/PaymentRouter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/authorization-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/authorization-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-adyen-common-model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-adyen-common-model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-module/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-module/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-prcoessor-compensator-adyen-async/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-prcoessor-compensator-adyen-async/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-processor-adyen-orchestrator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-processor-adyen-orchestrator/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-processor-executor-adyen/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-processor-executor-adyen/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

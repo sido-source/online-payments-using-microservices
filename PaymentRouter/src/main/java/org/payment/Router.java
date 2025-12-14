@@ -7,5 +7,6 @@ public class Router {
 
     Map<String, String> routingMap = new HashMap<>();
     String processor_code;
+    RouterStatus routerStatus;
 
 }

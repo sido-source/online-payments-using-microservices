@@ -1,0 +1,13 @@
+package org.payment.router.domain;
+
+public enum RouterEventType {
+    ROUTING_STARTED,
+    PSP_SELECTION_STARTED,
+    PSP_SELECTED,
+    NO_ROUTE_FOUND,
+    REQUEST_FORWARDED,
+    RESPONSE_RECEIVED,
+    PROCESSOR_TIMEOUT,
+    ROUTING_FAILED,
+    PROCESSOR_REGISTERED
+}
